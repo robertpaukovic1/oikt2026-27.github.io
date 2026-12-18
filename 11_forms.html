@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>  
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">   
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css"> 
+    <style>
+        #section{
+            padding: 60px 0;
+        }
+        
+    </style>
+</head>
+<body>  
+
+<!--Navbar-->
+
+
+<nav class="navbar navbar-expand-md navbar-light">
+    <div class="container-xxl">
+        <a href="#intro" class="navbar-brand">  
+            <i class="bi bi-book-half"></i>
+            <span class="fw-bold text-secondary">Net Ninja Pro-The Book</span>
+        </a>  
+        <!--gumb za mobilnu navigaciju-->
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+        data-bs-target="#main-nav" aria-controls="main-nav" aria-expanded="false" aria-label="Toogle navigation">
+        <span class="navbar-toggler-icon"></span>
+    </button>
+    </div><div class="collapse navbar-collapse justify-content-end me-5 align-center text-nowrap" id="main-nav">
+    <ul class="navbar-nav">
+        <li class="nav-item">
+            <a class="nav-link" href="#topics">O knjizi</a>
+        </li> 
+        <li class="nav-item">
+            <a class="nav-link" href="#reviews">Pregledi</a>
+        </li>  
+        <li class="nav-item">
+            <a class="nav-link" href="#contact">Kontakt</a>
+        </li>  
+        <li class="nav-item d-md-none">
+            <a class="nav-link" href="#pricing">Cijena</a>
+        </li>  
+         <li class="nav-item ms-2 d-none d-md-inline">
+            <a class="btn btn-secondary" href="#pricing">Kupi!</a>
+        </li>
+    </ul>
+</div>
+</nav>  
+
+
+<!--Navbar linkovi-->
+
+
+<!--Glavna slika i uvodni tekst-->
+<br>
+<br>
+<section id="intro">
+    <div class="container-lg">
+        <div class="row jusitfy-content-center align-items-center">
+            <div class="col-md-5 text-center text-md-start">
+                <h1>
+                    <div class="display-2">Crni pojas</div>  
+                    <div class="display-5 text-muted">Tvoje vještine kodiranja</div>
+                </h1>  
+                <p class="lead my-4 text-muted">Lorem ipsum dolor sit amet consectetur adipisicing elit. </p> 
+                <a href="#pricing" class="btn btn-secondary btn-lg">Kupi sada!</a>
+            </div>  
+            <div class="col-md-4 text-center d-none d-md-block">
+                <img class="img-fluid" src="/assets/ebook-cover.png" alt="ebook cover">
+            </div>
+        </div>
+    </div>
+</section>  
+
+<!--Planovi plaćanja-->  
+
+<section id="pricing" class="bg-light mt-5">
+    <div class="container-lg">
+        <div class="text-center">
+            <h2>Plan cijene</h2>
+            <p class="lead text-muted">Odaberi plan cijene koji vam odgovara</p>
+        </div>
+
+        <div class="row my-4 align-items-center justify-content-center g-5">
+            <div class="col-9 col-lg-4 col-xl-3">
+                <div class="card border-0">
+                    <div class="card-body text-center py-4">
+                        <h4 class="card-title">Početno izdanje</h4>  
+                        <p class="lead card-subtitle">eBook samo preuzmi</p> 
+                        <p class="display-5 my-4 text-primary fw-bold">$12.99</p>  
+                        <p class="card-text mx-5 text-muted d-none d-lg-block">Lorem ipsum, dolor sit amet consectetur adipisicing elit.</p>
+                        <a href="#" class="btn btn-outline-primary btn-lg mt-3">Kupi odmah!</a>
+                    </div>
+                </div>
+            </div>  
+             <div class="col-9 col-lg-4">
+                <div class="card border-primary border-2">  
+                    <div class="card-header text-center text-primary">Najpopularnija</div>
+                    <div class="card-body text-center py-5">
+                        <h4 class="card-title">Potpuno izdanje</h4>  
+                        <p class="lead card-subtitle">eBook preuzmi & sve nadograde</p> 
+                        <p class="display-4 my-4 text-primary fw-bold">$18.99</p>  
+                        <p class="card-text mx-5 text-muted d-none d-lg-block">Lorem ipsum dolor sit, amet consectetur adipisicing elit. Nobis quasi, iusto repudiandae fugiat esse alias consectetur ea adipisci voluptates illum numquam, laborum ipsa voluptatem dolorum labore obcaecati nam optio ipsam?.</p>
+                        <a href="#" class="btn btn-outline-primary btn-lg mt-3">Kupi odmah!</a>
+                    </div>  
+                    </div>
+                </div>  
+            <div class="col-4 col-lg-4 col-xl-3">
+                <div class="card border-primary border-2">  
+                    <div class="card-body text-center py-4">
+                        <h4 class="card-title">Krajnje izdanje</h4>  
+                        <p class="lead card-subtitle">eBook preuzmi & uđi</p> 
+                        <p class="display-4 my-4 text-primary fw-bold">$24.99</p>  
+                        <p class="card-text mx-5 text-muted d-none d-lg-block">Lorem ipsum dolor sit, amet consectetur adipisicing elit. Nobis quasi, iusto repudiandae fugiat esse alias consectetur ea adipisci voluptates illum numquam, laborum ipsa voluptatem dolorum labore obcaecati nam optio ipsam?.</p>
+                        <a href="#" class="btn btn-outline-primary btn-lg mt-3">Kupi odmah!</a>
+                    </div>  
+                    </div>
+                </div>
+            </div>
+        </div>  
+</section>  
+
+<!--Pregled tema-->  
+
+
+
+<section id="topics">
+    <div class="container-md">
+
+        <div class="text-center">
+            <h2>Unutar knjige</h2>
+            <p class="lead text-muted">
+                Brzi pregled tema koje ćeš naučiti.
+            </p>
+        </div>
+
+        <div class="row my-5 g-5 justify-content-around align-items-center">
+
+            <!-- Slika knjige -->
+            <div class="col-6 col-lg-4">
+                <img src="/assets/kindle.png" class="img-fluid" alt="ebook">
+            </div>
+
+            <!-- Harmonike -->
+            <div class="col-12 col-lg-6">
+
+                <div class="accordion" id="chapters">
+
+                    <!-- Poglavlje 1 -->
+                    <div class="accordion-item">
+                        <h2 class="accordion-header" id="heading-1">
+                            <button class="accordion-button collapsed" type="button"
+                                data-bs-toggle="collapse"
+                                data-bs-target="#chapter-1"
+                                aria-expanded="false"
+                                aria-controls="chapter-1">
+                                Poglavlje 1 - Tvoja prva web stranica
+                            </button>
+                        </h2>
+
+                        <div id="chapter-1" class="accordion-collapse collapse"
+                            aria-labelledby="heading-1"
+                            data-bs-parent="#chapters">
+
+                            <div class="accordion-body">
+                                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Consequuntur incidunt iusto suscipit ratione, expedita perferendis animi amet dicta accusamus eum.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Poglavlje 2 -->
+                    <div class="accordion-item">
+                        <h2 class="accordion-header" id="heading-2">
+                            <button class="accordion-button collapsed" type="button"
+                                data-bs-toggle="collapse"
+                                data-bs-target="#chapter-2"
+                                aria-expanded="false"
+                                aria-controls="chapter-2">
+                                Poglavlje 2 - Savladavanje CSS-a
+                            </button>
+                        </h2>
+
+                        <div id="chapter-2" class="accordion-collapse collapse"
+                            aria-labelledby="heading-2"
+                            data-bs-parent="#chapters">
+
+                            <div class="accordion-body">
+                                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Consequuntur incidunt iusto suscipit ratione, expedita perferendis animi amet dicta accusamus eum ea dignissimos aut similique tempora cupiditate tenetur, facilis alias quos.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Poglavlje 3 -->
+                    <div class="accordion-item">
+                        <h2 class="accordion-header" id="heading-3">
+                            <button class="accordion-button collapsed" type="button"
+                                data-bs-toggle="collapse"
+                                data-bs-target="#chapter-3"
+                                aria-expanded="false"
+                                aria-controls="chapter-3">
+                                Poglavlje 3 - Moć JavaScript-a
+                            </button>
+                        </h2>
+
+                        <div id="chapter-3" class="accordion-collapse collapse"
+                            aria-labelledby="heading-3"
+                            data-bs-parent="#chapters">
+
+                            <div class="accordion-body">
+                                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Consequuntur incidunt iusto suscipit ratione, expedita perferendis animi amet dicta accusamus eum ea dignissimos aut similique tempora cupiditate tenetur, facilis alias quos.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Poglavlje 4 -->
+                    <div class="accordion-item">
+                        <h2 class="accordion-header" id="heading-4">
+                            <button class="accordion-button collapsed" type="button"
+                                data-bs-toggle="collapse"
+                                data-bs-target="#chapter-4"
+                                aria-expanded="false"
+                                aria-controls="chapter-4">
+                                Poglavlje 4 - Pohranjivanje podataka u Firebase-u
+                            </button>
+                        </h2>
+
+                        <div id="chapter-4" class="accordion-collapse collapse"
+                            aria-labelledby="heading-4"
+                            data-bs-parent="#chapters">
+
+                            <div class="accordion-body">
+                                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Consequuntur incidunt iusto suscipit ratione, expedita perferendis animi amet dicta accusamus eum ea dignissimos aut similique tempora cupiditate tenetur, facilis alias quos.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </div>
+</section>  
+<!--Pregled liste-->   
+
+<section id="reviews" class="bg-light">
+    <div class="container-lg">
+        <div class="text-center">
+            <h2><i class="bi bi-stars"></i>Pregled knjiga</h2>
+            <p>Kakvo mišljenje imaju moji studenti o mojoj knjizi</p>
+        </div>  
+        <div class="row justify-content-center">
+            <div class="col-log-8">
+                <div class="list-group">
+                    <div class="list-group-item py-3">  
+                        <div class="pb-2">
+                          <i class="bi bi-star-fill"></i>
+                          <i class="bi bi-star-fill"></i>
+                          <i class="bi bi-star-fill"></i>
+                          <i class="bi bi-star-fill"></i>
+                          <i class="bi bi-star-fill"></i>
+                        </div>
+                        <h5 class="mb-1">Obvezna kupnja za svakog ambicioznoag web developera</h5>  
+                        <p class="mb-1">Lorem ipsum dolor sit amet consectetur adipisicing elit. Quam autem ullam voluptatibus quas dolore unde, accusantium accusamus eum modi recusandae expedita vel deserunt architecto. Recusandae distinctio veritatis asperiores non unde!</p>  
+                        <small>Pregledao Mario</small>
+                    </div>  
+                    <div class="list-group-item py-3">  
+                        <div class="pb-2">
+                          <i class="bi bi-star-fill"></i>
+                          <i class="bi bi-star-fill"></i>
+                          <i class="bi bi-star-fill"></i>
+                          <i class="bi bi-star-fill"></i>
+                          <i class="bi bi-star-fill"></i>
+                        </div>
+                        <h5 class="mb-1">Obvezna kupnja za svakog ambicioznoag web developera</h5>  
+                        <p class="mb-1">Lorem ipsum dolor sit amet consectetur adipisicing elit. Quam autem ullam voluptatibus quas dolore unde, accusantium accusamus eum modi recusandae expedita vel deserunt architecto. Recusandae distinctio veritatis asperiores non unde!</p>  
+                        <small>Pregledao Mario</small>
+                    </div>  
+                    <div class="list-group-item py-3">  
+                        <div class="pb-2">
+                          <i class="bi bi-star-fill"></i>
+                          <i class="bi bi-star-fill"></i>
+                          <i class="bi bi-star-fill"></i>
+                          <i class="bi bi-star-fill"></i>
+                          <i class="bi bi-star-fill"></i>
+                        </div>
+                        <h5 class="mb-1">Obvezna kupnja za svakog ambicioznoag web developera</h5>  
+                        <p class="mb-1">Lorem ipsum dolor sit amet consectetur adipisicing elit. Quam autem ullam voluptatibus quas dolore unde, accusantium accusamus eum modi recusandae expedita vel deserunt architecto. Recusandae distinctio veritatis asperiores non unde!</p>  
+                        <small>Pregledao Mario</small>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>  
+
+<!--Kontakt forma-->
+
+<section id="contact">
+    <div class="container-lg">
+        <div class="text-center">
+            <h2>Kontaktiraj me</h2>  
+            <p class="lead">Imaš kakvo pitanje ? Piši unutar polja ispod teksta.</p>
+        </div>
+        <div class="row justify-content-center my-5">
+            <div class="col-lg-6">
+                <form>
+                    <label for="email" class="form-label">Email adresa: </label>
+                    <input type="email" class="form-control" id="email" placeholder="e.g robi@example.com">  
+                    <br>
+                    
+                    <label for="name" class="form-label">Vaše ime:</label>
+                    <input type="text" class="form-control" id="name" placeholder="e.g. Robi">   
+                    <br>
+ 
+                    <label for="subject" class="form-label">Što te zanima ?</label>
+                    <select class="form-select" id="subject">
+                        <option value="pricing" selected>Upit o cijenama</option>
+                        <option value="pricing" selected>Upit o sadržaju</option>  
+                        <option value="pricing" selected>Drugi upit</option>
+                    </select>  
+                    <br> 
+                    <label for="query" class="form-label">Vaš upit...</label>   
+                    <textarea id="" class="form-control" style="height: 140px"></textarea>  
+                    <br>
+                    <div class="mb-4 text-center">
+                        <button type="sumbit" class="btn btn-secondary">Pošalji</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+</section>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>
+</body>
+</html>
